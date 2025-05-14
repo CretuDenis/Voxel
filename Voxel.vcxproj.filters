@@ -1,0 +1,184 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Source Files\basic_sources">
+      <UniqueIdentifier>{fd02ea2c-e70c-407a-938c-044652867f82}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\basic_headers">
+      <UniqueIdentifier>{ec6227a8-a3b9-460f-8778-e2310a7598c7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="shaders">
+      <UniqueIdentifier>{7d30b7c9-35c1-4c2c-932b-6a6ada3cd3f8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\resources">
+      <UniqueIdentifier>{b94fc074-11cc-4128-84bb-213d3a1e9f59}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="glad.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="VBO.cpp">
+      <Filter>Source Files\basic_sources</Filter>
+    </ClCompile>
+    <ClCompile Include="EBO.cpp">
+      <Filter>Source Files\basic_sources</Filter>
+    </ClCompile>
+    <ClCompile Include="Shader.cpp">
+      <Filter>Source Files\basic_sources</Filter>
+    </ClCompile>
+    <ClCompile Include="VAO.cpp">
+      <Filter>Source Files\basic_sources</Filter>
+    </ClCompile>
+    <ClCompile Include="TextureManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Texture.cpp">
+      <Filter>Source Files\basic_sources</Filter>
+    </ClCompile>
+    <ClCompile Include="Camera.cpp">
+      <Filter>Source Files\basic_sources</Filter>
+    </ClCompile>
+    <ClCompile Include="Chunk.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Block.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Rect.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Renderable.h">
+      <Filter>Header Files\basic_headers</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="VBO.h">
+      <Filter>Header Files\basic_headers</Filter>
+    </ClInclude>
+    <ClInclude Include="EBO.h">
+      <Filter>Header Files\basic_headers</Filter>
+    </ClInclude>
+    <ClInclude Include="Shader.h">
+      <Filter>Header Files\basic_headers</Filter>
+    </ClInclude>
+    <ClInclude Include="VAO.h">
+      <Filter>Header Files\basic_headers</Filter>
+    </ClInclude>
+    <ClInclude Include="TextureManager.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="stbi_image.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Texture.h">
+      <Filter>Header Files\basic_headers</Filter>
+    </ClInclude>
+    <ClInclude Include="Camera.h">
+      <Filter>Header Files\basic_headers</Filter>
+    </ClInclude>
+    <ClInclude Include="Chunk.h">
+      <Filter>Header Files\basic_headers</Filter>
+    </ClInclude>
+    <ClInclude Include="Block.h">
+      <Filter>Header Files\basic_headers</Filter>
+    </ClInclude>
+    <ClInclude Include="Rect.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Util.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ChunkRenderer.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FastNoiseLite.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ChunkGenerator.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="World.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Semaphore.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Window.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ChunkColumn.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="vertexShader.shader">
+      <Filter>shaders</Filter>
+    </None>
+    <None Include="fragmentShader.shader">
+      <Filter>shaders</Filter>
+    </None>
+    <None Include="testVertexShader.shader">
+      <Filter>shaders</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="..\..\..\..\OneDrive\Desktop\grass.png">
+      <Filter>Resource Files\resources</Filter>
+    </Image>
+    <Image Include="..\..\..\..\OneDrive\Desktop\grass.jpg">
+      <Filter>Resource Files\resources</Filter>
+    </Image>
+    <Image Include="..\..\..\..\OneDrive\Desktop\stone.jpg">
+      <Filter>Resource Files\resources</Filter>
+    </Image>
+    <Image Include="..\..\..\..\OneDrive\Desktop\dirt.jpg">
+      <Filter>Resource Files\resources</Filter>
+    </Image>
+    <Image Include="..\..\..\..\OneDrive\Desktop\grass_help.png">
+      <Filter>Resource Files\resources</Filter>
+    </Image>
+    <Image Include="..\..\..\..\OneDrive\Desktop\dirt.png">
+      <Filter>Resource Files\resources</Filter>
+    </Image>
+    <Image Include="..\..\..\..\OneDrive\Desktop\texture_sheet.png">
+      <Filter>Resource Files\resources</Filter>
+    </Image>
+    <Image Include="..\..\..\..\OneDrive\Desktop\terrain.png">
+      <Filter>Resource Files\resources</Filter>
+    </Image>
+    <Image Include="..\..\..\..\OneDrive\Desktop\atlas.png">
+      <Filter>Resource Files\resources</Filter>
+    </Image>
+    <Image Include="..\..\..\..\OneDrive\Desktop\texture_atlas.png">
+      <Filter>Resource Files\resources</Filter>
+    </Image>
+    <Image Include="..\..\..\..\OneDrive\Desktop\hand.png">
+      <Filter>Resource Files\resources</Filter>
+    </Image>
+    <Image Include="..\..\..\..\OneDrive\Desktop\realistic_grass.png">
+      <Filter>Resource Files\resources</Filter>
+    </Image>
+    <Image Include="..\..\..\..\OneDrive\Desktop\grass_old.png">
+      <Filter>Resource Files\resources</Filter>
+    </Image>
+    <Image Include="..\..\..\..\OneDrive\Desktop\test_atlas.png">
+      <Filter>Resource Files\resources</Filter>
+    </Image>
+  </ItemGroup>
+</Project>

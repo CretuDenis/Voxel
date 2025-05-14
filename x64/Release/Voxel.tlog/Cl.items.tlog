@@ -1,0 +1,13 @@
+C:\Users\awper\source\repos\Voxel\Voxel\Block.cpp;C:\Users\awper\source\repos\Voxel\Voxel\x64\Release\Block.obj
+C:\Users\awper\source\repos\Voxel\Voxel\Camera.cpp;C:\Users\awper\source\repos\Voxel\Voxel\x64\Release\Camera.obj
+C:\Users\awper\source\repos\Voxel\Voxel\Chunk.cpp;C:\Users\awper\source\repos\Voxel\Voxel\x64\Release\Chunk.obj
+C:\Users\awper\source\repos\Voxel\Voxel\EBO.cpp;C:\Users\awper\source\repos\Voxel\Voxel\x64\Release\EBO.obj
+C:\Users\awper\source\repos\Voxel\Voxel\glad.c;C:\Users\awper\source\repos\Voxel\Voxel\x64\Release\glad.obj
+C:\Users\awper\source\repos\Voxel\Voxel\main.cpp;C:\Users\awper\source\repos\Voxel\Voxel\x64\Release\main.obj
+C:\Users\awper\source\repos\Voxel\Voxel\Rect.cpp;C:\Users\awper\source\repos\Voxel\Voxel\x64\Release\Rect.obj
+C:\Users\awper\source\repos\Voxel\Voxel\Renderable.h;C:\Users\awper\source\repos\Voxel\Voxel\x64\Release\Renderable.obj
+C:\Users\awper\source\repos\Voxel\Voxel\Shader.cpp;C:\Users\awper\source\repos\Voxel\Voxel\x64\Release\Shader.obj
+C:\Users\awper\source\repos\Voxel\Voxel\Texture.cpp;C:\Users\awper\source\repos\Voxel\Voxel\x64\Release\Texture.obj
+C:\Users\awper\source\repos\Voxel\Voxel\TextureManager.cpp;C:\Users\awper\source\repos\Voxel\Voxel\x64\Release\TextureManager.obj
+C:\Users\awper\source\repos\Voxel\Voxel\VAO.cpp;C:\Users\awper\source\repos\Voxel\Voxel\x64\Release\VAO.obj
+C:\Users\awper\source\repos\Voxel\Voxel\VBO.cpp;C:\Users\awper\source\repos\Voxel\Voxel\x64\Release\VBO.obj

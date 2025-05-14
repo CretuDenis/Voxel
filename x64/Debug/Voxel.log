@@ -1,0 +1,67 @@
+﻿  main.cpp
+C:\Users\awper\source\repos\Voxel\Voxel\VBO.h(53,18): warning C4812: obsolete declaration style: please use 'VertexFormat<T>::VertexFormat' instead
+C:\Users\awper\source\repos\Voxel\Voxel\VBO.h(85,3): warning C4984: 'if constexpr' is a C++17 language extension
+C:\Users\awper\source\repos\Voxel\Voxel\VBO.h(87,8): warning C4984: 'if constexpr' is a C++17 language extension
+C:\Users\awper\source\repos\Voxel\Voxel\VBO.h(89,8): warning C4984: 'if constexpr' is a C++17 language extension
+C:\Users\awper\source\repos\Voxel\Voxel\VBO.h(91,8): warning C4984: 'if constexpr' is a C++17 language extension
+C:\Users\awper\source\repos\Voxel\Voxel\VBO.h(93,8): warning C4984: 'if constexpr' is a C++17 language extension
+C:\Users\awper\source\repos\Voxel\Voxel\Camera.h(75,12): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+C:\Users\awper\source\repos\Voxel\Voxel\Camera.h(76,12): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+C:\Users\awper\source\repos\Voxel\Voxel\Camera.h(80,17): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\awper\source\repos\Voxel\Voxel\Camera.h(81,17): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\awper\source\repos\Voxel\Voxel\Camera.h(82,11): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+C:\Users\awper\source\repos\Voxel\Voxel\Camera.h(83,11): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+C:\Users\awper\source\repos\Voxel\Voxel\ChunkGenerator.h(9,9): warning C4005: 'LEFT': macro redefinition
+C:\Users\awper\source\repos\Voxel\Voxel\ChunkGenerator.h(10,9): warning C4005: 'RIGHT': macro redefinition
+C:\Users\awper\source\repos\Voxel\Voxel\ChunkGenerator.h(43,16): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+C:\Users\awper\source\repos\Voxel\Voxel\ChunkGenerator.h(87,21): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+C:\Users\awper\source\repos\Voxel\Voxel\ChunkGenerator.h(126,19): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+C:\Users\awper\source\repos\Voxel\Voxel\ChunkGenerator.h(200,21): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+C:\Users\awper\source\repos\Voxel\Voxel\ChunkGenerator.h(252,16): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+C:\Users\awper\source\repos\Voxel\Voxel\ChunkColumn.h(82,21): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+C:\Users\awper\source\repos\Voxel\Voxel\ChunkColumn.h(115,19): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+C:\Users\awper\source\repos\Voxel\Voxel\ChunkColumn.h(128,19): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+C:\Users\awper\source\repos\Voxel\Voxel\ChunkColumn.h(141,19): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+C:\Users\awper\source\repos\Voxel\Voxel\ChunkColumn.h(153,19): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+C:\Users\awper\source\repos\Voxel\Voxel\ChunkColumn.h(239,36): warning C4267: 'return': conversion from 'size_t' to 'uint32_t', possible loss of data
+C:\Users\awper\source\repos\Voxel\Voxel\main.cpp(83,20): warning C4244: 'argument': conversion from 'time_t' to 'int', possible loss of data
+C:\Users\awper\source\repos\Voxel\Voxel\main.cpp(87,21): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\awper\source\repos\Voxel\Voxel\main.cpp(92,36): warning C4244: '=': conversion from 'int32_t' to 'T', possible loss of data
+C:\Users\awper\source\repos\Voxel\Voxel\main.cpp(92,36): warning C4244:         with
+C:\Users\awper\source\repos\Voxel\Voxel\main.cpp(92,36): warning C4244:         [
+C:\Users\awper\source\repos\Voxel\Voxel\main.cpp(92,36): warning C4244:             T=float
+C:\Users\awper\source\repos\Voxel\Voxel\main.cpp(92,36): warning C4244:         ]
+C:\Users\awper\source\repos\Voxel\Voxel\main.cpp(93,36): warning C4244: '=': conversion from 'int32_t' to 'T', possible loss of data
+C:\Users\awper\source\repos\Voxel\Voxel\main.cpp(93,36): warning C4244:         with
+C:\Users\awper\source\repos\Voxel\Voxel\main.cpp(93,36): warning C4244:         [
+C:\Users\awper\source\repos\Voxel\Voxel\main.cpp(93,36): warning C4244:             T=float
+C:\Users\awper\source\repos\Voxel\Voxel\main.cpp(93,36): warning C4244:         ]
+C:\Users\awper\source\repos\Voxel\Voxel\main.cpp(97,13): warning C4244: 'initializing': conversion from 'T' to 'int', possible loss of data
+C:\Users\awper\source\repos\Voxel\Voxel\main.cpp(97,13): warning C4244:         with
+C:\Users\awper\source\repos\Voxel\Voxel\main.cpp(97,13): warning C4244:         [
+C:\Users\awper\source\repos\Voxel\Voxel\main.cpp(97,13): warning C4244:             T=float
+C:\Users\awper\source\repos\Voxel\Voxel\main.cpp(97,13): warning C4244:         ]
+C:\Users\awper\source\repos\Voxel\Voxel\main.cpp(98,14): warning C4244: 'initializing': conversion from 'T' to 'int', possible loss of data
+C:\Users\awper\source\repos\Voxel\Voxel\main.cpp(98,14): warning C4244:         with
+C:\Users\awper\source\repos\Voxel\Voxel\main.cpp(98,14): warning C4244:         [
+C:\Users\awper\source\repos\Voxel\Voxel\main.cpp(98,14): warning C4244:             T=float
+C:\Users\awper\source\repos\Voxel\Voxel\main.cpp(98,14): warning C4244:         ]
+C:\Users\awper\source\repos\Voxel\Voxel\main.cpp(116,19): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\awper\source\repos\Voxel\Voxel\main.cpp(124,22): warning C4305: 'argument': truncation from 'double' to 'GLfloat'
+C:\Users\awper\source\repos\Voxel\Voxel\main.cpp(124,16): warning C4305: 'argument': truncation from 'double' to 'GLfloat'
+C:\Users\awper\source\repos\Voxel\Voxel\VBO.h(97,57): warning C4312: 'type cast': conversion from '_Ty' to 'void *' of greater size
+C:\Users\awper\source\repos\Voxel\Voxel\VBO.h(97,57): warning C4312:         with
+C:\Users\awper\source\repos\Voxel\Voxel\VBO.h(97,57): warning C4312:         [
+C:\Users\awper\source\repos\Voxel\Voxel\VBO.h(97,57): warning C4312:             _Ty=unsigned int
+C:\Users\awper\source\repos\Voxel\Voxel\VBO.h(97,57): warning C4312:         ]
+C:\Users\awper\source\repos\Voxel\Voxel\VBO.h(99,66): warning C4312: 'type cast': conversion from '_Ty' to 'void *' of greater size
+C:\Users\awper\source\repos\Voxel\Voxel\VBO.h(99,66): warning C4312:         with
+C:\Users\awper\source\repos\Voxel\Voxel\VBO.h(99,66): warning C4312:         [
+C:\Users\awper\source\repos\Voxel\Voxel\VBO.h(99,66): warning C4312:             _Ty=unsigned int
+C:\Users\awper\source\repos\Voxel\Voxel\VBO.h(99,66): warning C4312:         ]
+C:\Users\awper\source\repos\Voxel\Voxel\VBO.h(53,18): warning C4812: obsolete declaration style: please use 'VertexFormat<T>::VertexFormat' instead
+C:\Users\awper\source\repos\Voxel\Voxel\VBO.h(53,18): warning C4812:         with
+C:\Users\awper\source\repos\Voxel\Voxel\VBO.h(53,18): warning C4812:         [
+C:\Users\awper\source\repos\Voxel\Voxel\VBO.h(53,18): warning C4812:             T=unsigned int
+C:\Users\awper\source\repos\Voxel\Voxel\VBO.h(53,18): warning C4812:         ]
+  Voxel.vcxproj -> C:\Users\awper\source\repos\Voxel\x64\Debug\Voxel.exe
