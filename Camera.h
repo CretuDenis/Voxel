@@ -38,10 +38,10 @@ public:
 	inline static glm::vec3 getCameraUp() { return cameraUp; }
 	inline static glm::mat4 getCameraView() { return glm::lookAt(cameraPos, cameraPos + cameraFront, cameraUp); }
 
-	static void processCameraInput(Window& window, const float& deltaTime,int& num_of_faces,int& holdTime1, int& holdTime2)
+	static void processCameraInput(Window& window, const float& deltaTime)
 	{
 		//printf("%f %f %f\n", Camera::getCameraPos().x, Camera::getCameraPos().y, Camera::getCameraPos().z);
-		const float cameraSpeed = 50.0f * deltaTime; // adjust accordingly
+		const float cameraSpeed = 200.0f * deltaTime; // adjust accordingly
 		if (glfwGetKey(window.getWindowPointer(), GLFW_KEY_ESCAPE))
 			glfwSetWindowShouldClose(window.getWindowPointer(), true);
 		if (glfwGetKey(window.getWindowPointer(), GLFW_KEY_W) == GLFW_PRESS)
@@ -52,20 +52,6 @@ public:
 			Camera::setCameraPos(Camera::getCameraPos() - glm::normalize(glm::cross(Camera::getCameraFront(), Camera::getCameraUp())) * cameraSpeed);
 		if (glfwGetKey(window.getWindowPointer(), GLFW_KEY_D) == GLFW_PRESS)
 			Camera::setCameraPos(Camera::getCameraPos() + glm::normalize(glm::cross(Camera::getCameraFront(), Camera::getCameraUp())) * cameraSpeed);
-		if (glfwGetKey(window.getWindowPointer(), GLFW_KEY_R) == GLFW_PRESS)
-		{
-			holdTime1++;
-			printf("face %d drawn", (num_of_faces+6) / 6);
-		}
-		else
-			holdTime1 = 0; 
-		if (glfwGetKey(window.getWindowPointer(), GLFW_KEY_T) == GLFW_PRESS)
-		{
-			holdTime2++;
-			printf("face %d drawn", (num_of_faces-6) / 6);
-		}
-		else
-			holdTime2 = 0;
 	}
 
 	static void cameraMouseCallBack(GLFWwindow* window,double xpos,double ypos)

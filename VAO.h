@@ -1,9 +1,10 @@
 #pragma once
+#include <stdint.h>
 
 class VAO
 {
 private:
-	unsigned int vaoID;
+	uint32_t vaoID;
 public:
 	VAO();
 	void bind();

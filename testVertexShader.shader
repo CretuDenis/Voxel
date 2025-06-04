@@ -11,6 +11,7 @@ uniform mat4 proj;
 
 uniform vec3 chunkOffset;
 uniform float numTextures;
+uniform float u_time;
 
 //TOP 0
 //BOTTOM 1
@@ -19,11 +20,23 @@ uniform float numTextures;
 //FRONT 4
 //BACK 5
 
+const float PI = 3.14159;
+
+float sin2f(float x,float y)
+{
+    return sin(x + u_time/2.0f)*cos(PI*y) + sin(y)*cos(x);
+}
+
+float cos2f(float x,float y)
+{
+    return cos(PI*x + u_time/2.0f)*cos(y) - sin(y)*sin(PI*x);
+}
+
 vec3 getFaceVertex(int vertexID, int faceType)
 {
     vec3 bottomLeft, bottomRight, topLeft, topRight;
 
-    if (faceType == 4) 
+    if (faceType == 4) // top face
     {
         bottomLeft  = vec3(0.0, 1.0, 1.0);
         bottomRight = vec3(1.0, 1.0, 1.0);
@@ -120,13 +133,19 @@ vec3 getInChunkPos()
 void main()
 {
     uint faceType = (faceData >> 17) & 0x00000007u;
+    uint textureIndex = (faceData >> 20) & 0x000000FFu;
     face_orientation = faceType;
+
     vec3 vertexPos = getFaceVertex(gl_VertexID,int(faceType));
     vec3 chunkPos = getInChunkPos();
 
     vec3 worldPos = vertexPos + chunkPos + chunkOffset;
 
-    gl_Position = proj*view*model*vec4(worldPos, 1.0);
+    if(textureIndex == 222u)
+        worldPos = worldPos + vec3(0.0,(sin2f(worldPos.x,worldPos.z) + cos2f(worldPos.x,worldPos.z))/10 - 0.2,0.0);
+
+    vec4 pos = proj*view*model*vec4(worldPos, 1.0);
+    gl_Position = pos;
     TexCoord = sampleTextureCoords(gl_VertexID);
 
     color = vec3(vertexPos);
